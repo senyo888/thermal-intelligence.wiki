@@ -1,19 +1,23 @@
-**Thermal Intelligence · RC.1**
+**Thermal Intelligence Thermostat**
 
-- [Wiki home](Home)
-- [Install RC.1](Installing-the-release-candidate)
-- [Configuration](Configuration)
-- [Reading the card](Reading-the-card)
-- [State gallery](State-gallery)
-- [Thermal Intelligence in your home](Architecture-and-ownership)
-- [VT lock control](VT-lock-control)
-- [Compatibility](Compatibility)
-- [Troubleshooting](Troubleshooting)
-- [HACS custom repository](HACS-custom-repository)
+- [Home](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Home.md)
+- [1.0.0 introduction](https://github.com/senyo888/thermal-intelligence/blob/346b11d5ec37af584571eaa482178d67cd6bc41a/docs/v1.0.0.md)
+- [Published RC.3](https://github.com/senyo888/thermal-intelligence/blob/main/docs/rc-3.md)
+- [Marketplace installation](https://github.com/senyo888/thermal-intelligence/blob/main/docs/marketplace.md)
+- [Published RC.1 record](https://github.com/senyo888/thermal-intelligence/blob/main/docs/rc-1.md)
+- [Beta.7 package and limits](https://github.com/senyo888/thermal-intelligence/blob/main/docs/beta-7.md)
+- [Historical beta.4 installation](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Installing-the-beta.md)
+- [Set up your first room](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Configuration.md)
+- [Reading the card](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Reading-the-card.md)
+- [State gallery](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/State-gallery.md)
+- [Thermal Intelligence in your home](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Architecture-and-ownership.md)
+- [VT lock control](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/VT-lock-control.md)
+- [Compatibility](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Compatibility.md)
+- [Troubleshooting](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Troubleshooting.md)
+- [HACS custom repository](https://github.com/senyo888/thermal-intelligence/blob/main/docs/hacs.md)
 
 **Project**
 
-- [Contributions](https://github.com/senyo888/thermal-intelligence/blob/develop/CONTRIBUTING.md)
-- [Security](https://github.com/senyo888/thermal-intelligence/blob/develop/SECURITY.md)
+- [Contributions](https://github.com/senyo888/thermal-intelligence/blob/main/CONTRIBUTING.md)
+- [Security](https://github.com/senyo888/thermal-intelligence/blob/main/SECURITY.md)
 - [Dependency monitoring](https://github.com/senyo888/thermal-intelligence/blob/main/docs/dependency-monitoring.md)
-- [Historical beta installation](Installing-the-beta)

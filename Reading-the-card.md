@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/senyo888/thermal-intelligence/main/assets/presentation/wiki-reading-the-card.png" alt="Thermal Intelligence Wiki — Reading the card" width="100%">
-
 # Reading the card
+
+This guide covers the 1.0.0 card. For example, a room can be below target, its valve can be closed, and the temperature can still be rising. Read the arc, chip and fine ring together. [Choose the sources for your room](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Configuration.md).
 
 ## Every detail has a purpose
 
@@ -37,9 +37,11 @@ The staggered glint of the small lights around the dial and the slope ring's gen
 
 Each configured icon combines a compact reading with colour that follows its meaning. Humidity follows your display bands; window, presence and motion distinguish **Open/Closed**, **Home/Away** and **Detected/Clear**; supported presets retain their own Frost, Eco, Comfort and Boost colours. Active, inactive and unknown observations receive distinct treatments, with missing information muted.
 
+The combined control indicator puts a reported owner and its applicable preset or last confirmed Schedule mode in one place. Open it to inspect the evidence. The history-marked hand records a confirmed action from this card. An ordinary hand can identify a controller reporting Manual. [Choose the icon and map its source](https://github.com/senyo888/thermal-intelligence/blob/main/docs/wiki/Configuration.md#arrange-the-top-row).
+
 Choose which readings appear, their order, labels and icons for each card. Humidity, temperature, valve position and provider features can sit beside the room name without filling the main dial with detail. Tap a reading for its focused panel or Home Assistant source details. The compact VT lock indicates its reported state and opens [Lock/Unlock controls](https://github.com/senyo888/thermal-intelligence/blob/main/docs/lock-control.md) for verified administrators when supported.
 
-**Humidity presentation is customisable.** Set four boundaries for too dry, the start and end of your good range, and too wet. The display uses blue, amber, green, amber and red bands, with a reading and explanation in the humidity panel. These are visual preferences for this card; they do not change heating or humidity control. Save them through Home Assistant's visual card editor; the in-card adjustment panel provides a draft to copy.
+**Humidity colours belong to each card.** New cards use four boundaries for too dry, the start and end of the good range, and too wet. The five bands run from blue through amber and green to amber and red. Older cards with two saved limits show below, within or above that range. In the dashboard editor, open **Humidity display** to edit the limits or switch to four markers. Tap the humidity reading to see its band and preview a change. You can copy that draft or save your settings through the dashboard editor. These colours only change how humidity looks on this card.
 
 <details>
 <summary>Explore window details and administrator lock controls</summary>
@@ -75,6 +77,6 @@ This keeps occasional settings close without putting every control on the everyd
   </tr>
 </table>
 
-*These beta.2 captures use synthetic data and illustrate controls retained in RC.1; the current response-arc behaviour is described above.*
+*These beta.2 captures use synthetic data and illustrate controls retained in RC.3; the current response-arc behaviour is described above.*
 
 </details>
